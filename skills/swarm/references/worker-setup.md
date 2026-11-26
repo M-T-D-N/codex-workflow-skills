@@ -21,7 +21,7 @@ Discover missing facts with the smallest read-only inspection of the applicable 
 
 ## Common environments
 
-- **No worker available:** Main completes the task. A separate worker is optional.
+- **No worker available:** Main carries out the work it can verify directly. Record an explicitly required independent review as outstanding.
 - **Local model service already configured:** Use its published control-plane entrypoint and existing lifecycle rules. A stopped service may still be usable when that authorized entrypoint starts it and verifies exact readiness. A model responding to chat alone does not prove safe file editing or verifiable task execution. Distinguish a borrowed instance from one this task started, including prewarm, and retain the identity needed for safe release.
 - **Host-native agent tools:** Use only documented spawn, messaging, waiting, reuse, and cancellation operations. Check model availability, child context, sandbox inheritance, and parallel-work conditions. Include the [native startup and waiting instructions](luna-lane.md) in the handoff; pass relevant changes again when reusing an idle child. Agent handles and app task IDs are different identities.
 - **Ordinary app worker:** Use only when the user authorizes a new app task and its tools are available. Agent handles are not app thread IDs; follow the [app dispatch and file-return instructions](app-lane.md). Never use a new app task to evade native capacity or permission restrictions.

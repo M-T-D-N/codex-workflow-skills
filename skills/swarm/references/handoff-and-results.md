@@ -59,7 +59,17 @@ After a failed, invalid, ambiguous or incomplete Qwen result, confirm execution 
 
 After a native spawn is rejected by capacity/model/surface availability, do not repeat it. Inspect `list_agents` at most once if useful; reuse only an exactly compatible idle non-root child via supported `followup_task`, otherwise Main owns the unit. Do not infer a slot leak or create a new task/fork to evade the limit. Reuse an unresolved common execution failure for affected units until evidence changes.
 
-Use independent review only when requested or justified by consequence, conflicting evidence, or a material validation gap. Main makes consequential final judgments and owns acceptance. When independent review is warranted, select a native worker suited to the review unit. For a specifically justified, cheap, non-final Qwen evidence check, read [Qwen critic](qwen-critic.md); it is not a routine stage, and Qwen never reviews its own candidate. Otherwise Main reviews unless independence is an explicit acceptance condition; report unavailable independent review honestly.
+### Independent review
+
+Use independent review only when requested or justified by consequence, conflicting evidence, or a material validation gap. Main owns acceptance and consequential final judgments. If a direct check settles the question and independent review was not requested, use that check.
+
+Select one fresh reviewer who can answer the question and is authorized to see the required evidence. Honor an explicit reviewer choice within those limits. If that reviewer is unavailable, report the unmet requirement. Among comparably capable and authorized reviewers, prefer a different model family from the one that produced the candidate. For a cheap, non-final Qwen evidence check, apply the existing [Qwen critic conditions](qwen-critic.md). Qwen never reviews its own candidate.
+
+Trace authorship through the workers that produced or materially edited the exact candidate revision. Use execution evidence to identify their model families. Record mixed authorship when several families contributed, and unknown authorship when only the requested model is known or conflicting records remain unresolved. A fresh reviewer can still check the candidate in either case. Describe the review as cross-family only when the candidate has one established family and the reviewer's established family differs.
+
+Choose the reviewer's capabilities for the question. For example, on an authorized Antigravity installation that lists them, Gemini 4 Neon can check a GPT-authored report against its sources, and Gemini 4 Carbon can look for counterexamples to a GPT-authored design or passing tests. A fresh native GPT reviewer can check a Gemini-authored candidate. Use the configured surface's supported model ID and effort. Distinguish the model requested from any identity independently returned by the provider.
+
+Give the reviewer the requirements, exact candidate revision, necessary sources and a neutral question. Withhold the author's self-assessment and Main's suspected answer from the first request unless they are themselves the material under review. Ask for a verdict, source locations, a minimal counterexample or direct check, and material gaps. Main verifies each material finding against the candidate. If independent review is unavailable, report that state. Main may check the candidate directly when independence is optional. An explicit independence requirement remains open.
 
 ## Result contract
 

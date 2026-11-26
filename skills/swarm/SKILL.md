@@ -1,13 +1,15 @@
 ---
 name: swarm
-description: Delegate substantial, bounded implementation, investigation, verification or document work before Main solves it, including later units, resumed handoffs and result acceptance. Use for independently checkable evidence audits, trace comparisons and document consistency work; skip trivial tool-complete work and inseparable Main judgment.
+description: Delegate substantial, bounded implementation, investigation, verification or document work before Main solves it, including later units, resumed handoffs and result acceptance. Use for explicitly requested independent reviews, including small reports or code samples, and for evidence audits, trace comparisons and document consistency work. Skip trivial direct checks and inseparable Main judgment.
 ---
 
 # Swarm
 
 Delegate worthwhile, independently checkable work before Main solves it. Reduce Main's investigation, implementation and rework while preserving the user's outcome and verification. Do not invent work, fragment a coherent unit or count calls as savings.
 
-This portable edition supplies instructions, not a worker runtime, model weights or executable adapter. Read [worker setup](references/worker-setup.md) only when the current environment does not establish an authorized worker contract. Use the selected model and effort only when the host exposes them; otherwise Main owns the unit. Never invent model identifiers, executable paths or substitute-model cascades.
+For an independent review, use the [reviewer selection and acceptance rules](references/handoff-and-results.md#independent-review) before dispatch.
+
+This portable edition supplies instructions, not a worker runtime, model weights or executable adapter. Read [worker setup](references/worker-setup.md) only when the current environment does not establish an authorized worker contract. Use the selected model and effort only when the host exposes them; otherwise Main owns any work it can perform. Main can continue its own checks while an explicitly required independent review remains outstanding. Never invent model identifiers, executable paths or substitute-model cascades.
 
 ## Preserve authority
 
@@ -46,7 +48,7 @@ Use these workload splits as starting points, informed by [official model select
 - **Astra Main:** keep ambiguous requirements, consequential design choices, evidence conflicts and final integration with Main. Delegate ready implementation and validation to Sol, visual/writing/scoped UI work to Terra, and focused extraction/tests to Luna or eligible Qwen. Main still handles inseparably coupled work; it need not design the worker's entire patch before handoff.
 - **GPT-6.1 Sol High Main:** Main may own a cohesive implementation/integration path while delegating worthwhile independent evidence, tests and visual/writing/UI units. Use another Sol for a substantial independent implementation unit when offloading or parallel work benefits the outcome, without duplicating Main's implementation. Keep unresolved meaning with Main; do not insert an Astra review or change Main merely because Sol is selected.
 
-For either Main, select by the unit and handoff/review cost, not a fixed model ladder or quota. Reuse the same worker for directly related changes; a different audience, artifact or input/tool boundary may justify a fresh bounded handoff when old context is no longer useful. Model choice does not authorize concurrent control of the same UI or shared mutable state.
+For either Main, select by the unit and handoff/review cost, not a fixed model ladder or quota. Reuse the same worker for directly related changes; a different audience, artifact or input/tool boundary may justify a fresh bounded handoff when old context is no longer useful. A worker that produced or materially edited the candidate is ineligible to review it independently. Model choice does not authorize concurrent control of the same UI or shared mutable state.
 
 ### Worker reasoning effort
 
