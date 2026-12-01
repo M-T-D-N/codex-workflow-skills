@@ -1,13 +1,13 @@
 ---
 name: swarm
-description: Delegate substantial, bounded implementation, investigation, verification or document work before Main solves it, including later units, resumed handoffs and result acceptance. Use for explicitly requested independent reviews, including small reports or code samples, and for evidence audits, trace comparisons and document consistency work. Skip trivial direct checks and inseparable Main judgment.
+description: Delegate substantial, bounded implementation, investigation, verification or document work before Main solves it, including later units, resumed handoffs and result acceptance. Route independent review of even a small or Main-only result when requested or justified by consequence, conflicting evidence, or a material validation gap. Also use for evidence audits, trace comparisons and document consistency work. Skip trivial direct checks and inseparable Main judgment.
 ---
 
 # Swarm
 
 Delegate worthwhile, independently checkable work before Main solves it. Reduce Main's investigation, implementation and rework while preserving the user's outcome and verification. Do not invent work, fragment a coherent unit or count calls as savings.
 
-For an independent review, use the [reviewer selection and acceptance rules](references/handoff-and-results.md#independent-review) before dispatch.
+Apply the same [independent review criteria](references/handoff-and-results.md#independent-review) before accepting work Main did alone or a worker delivered. If a direct check settles the question and the user did not request independence, use that check.
 
 This portable edition supplies instructions, not a worker runtime, model weights or executable adapter. Read [worker setup](references/worker-setup.md) only when the current environment does not establish an authorized worker contract. Use the selected model and effort only when the host exposes them; otherwise Main owns any work it can perform. Main can continue its own checks while an explicitly required independent review remains outstanding. Never invent model identifiers, executable paths or substitute-model cascades.
 

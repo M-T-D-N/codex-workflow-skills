@@ -63,7 +63,15 @@ After a native spawn is rejected by capacity/model/surface availability, do not 
 
 Use independent review only when requested or justified by consequence, conflicting evidence, or a material validation gap. Main owns acceptance and consequential final judgments. If a direct check settles the question and independent review was not requested, use that check.
 
-Select one fresh reviewer who can answer the question and is authorized to see the required evidence. Honor an explicitly requested eligible reviewer. Otherwise, use the [native reviewer](luna-lane.md#dispatch-and-ownership) with `model="gpt-6.2-sol"`, `reasoning_effort="high"`, and `fork_turns="none"` when the host supports that invocation. Give the reviewer only the evidence needed for the question.
+Choose one fresh reviewer for a warranted review, in this order:
+
+1. Use the reviewer the user explicitly requests, subject to its eligibility and data permissions. If the request cannot be met, report the reason. A project preference cannot override the user's choice.
+2. When the user leaves the choice open, use Antigravity (AGY) only if a trusted project configuration selects it and the conditions below are met.
+3. Otherwise use the [native Codex reviewer](luna-lane.md#dispatch-and-ownership) with `model="gpt-6.2-sol"`, `reasoning_effort="high"`, and `fork_turns="none"` when the host supports those settings. Report an unavailable route and any outstanding review requirement.
+
+**Optional Antigravity (AGY) route.** Selecting AGY also requires separate authorization to send the exact candidate excerpt and supporting evidence to Google. Keep Codex-only material in Codex. Use a dedicated workspace containing only the approved packet and a verified, restricted profile. Check that file access outside the workspace, enabled tools and automatically loaded customizations (including personal or inherited rules, hooks and MCP servers) cannot expose additional material. If that boundary cannot be verified, skip AGY.
+
+With those conditions met and AI Credit Overages set to `Never`, start a fresh review with the official signed-in CLI, for example `agy -p "<review packet>" --model gemini-4-neon-high --mode default --output-format json --sandbox`. Check the response and access diagnostics against the required sources. If the reviewer missed a required source, record the review as incomplete even if the CLI exited successfully. [Headless permissions](https://antigravity.google/docs/cli/headless/#permissions-in-headless-mode) · [Customization discovery](https://antigravity.google/docs/customization-discovery/) · [Quota and overages](https://antigravity.google/docs/plans/)
 
 Distinguish the requested model from any model identity independently returned by the provider. For a specifically justified, cheap, non-final Qwen evidence check, apply the existing [Qwen critic conditions](qwen-critic.md). Qwen never reviews its own candidate.
 
